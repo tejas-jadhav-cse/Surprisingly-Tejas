@@ -182,11 +182,13 @@ export const site = {
     { image: "/moments/garba.webp", alt: "A packed hall at the Garba festival, under a gold chandelier", caption: "Told you. Full room.", wide: true, tint: "#FFE9D6", icon: "mic", position: "50% 50%" },
     { image: "/moments/nasa-mentor.webp", alt: "A NASA Hacks 2025 mentor card", caption: "Proof, in case my mom asks", wide: false, tint: "#EFEBFF", icon: "ticket", position: "55% 50%" },
     { image: "/moments/sunhacks.webp", alt: "SUNHacks winners and organisers on stage with giant cheques", caption: "Nobody looked at the same camera", wide: true, tint: "#DDF7E5", icon: "star", position: "50% 60%" },
-    { image: null, alt: "Photo: me on a mic", caption: "Quiet guy, minute eleven", wide: false, tint: "#FFE1EC", icon: "mic", position: "50% 50%" },
+    { image: "/moments/on-the-mic.webp", alt: "Seen from behind, talking into a mic, with the crowd reflected in a glass wall", caption: "Quiet guy, minute eleven", wide: false, tint: "#FFE1EC", icon: "mic", position: "0% 50%" },
     { image: "/moments/nasa-hackathon.webp", alt: "Teams and mentors around a long table at NASA Hacks", caption: "Everyone listening. My favourite sound", wide: true, tint: "#DDEBFF", icon: "headphones", position: "25% 50%" },
-    { image: null, alt: "Photo: SECT India meetup", caption: "It got out of hand, nicely", wide: true, tint: "#FFF1C2", icon: "smile", position: "50% 50%" },
-    { image: null, alt: "Photo: me, cooking", caption: "Biryani in progress. Do not disturb", wide: false, tint: "#FFE9D6", icon: "pot", position: "50% 50%" },
-    { image: null, alt: "Photo: Navodaya friends", caption: "Hostel gang. Still in touch", wide: true, tint: "#DDEBFF", icon: "heart", position: "50% 50%" },
+    { image: "/moments/auditorium.webp", alt: "Seen from behind, speaking to a full auditorium with red seats", caption: "It got out of hand, nicely", wide: true, tint: "#FFF1C2", icon: "smile", position: "70% 50%" },
+    { image: "/moments/backstage.webp", alt: "Smiling in a shirt, striped tie and red lanyard next to the DJ desk", caption: "Tie on. Phone at 4%", wide: false, tint: "#FFE9D6", icon: "headphones", position: "50% 60%" },
+    { image: "/moments/sih-briefing.webp", alt: "Explaining the internal Smart India Hackathon 2025 in front of a big screen", caption: "Hands do half the talking", wide: true, tint: "#DDEBFF", icon: "laptop", position: "100% 50%" },
+    { image: "/moments/listening.webp", alt: "Listening closely with folded arms while someone explains an idea", caption: "This is my listening face", wide: false, tint: "#FFE1EC", icon: "headphones", position: "62% 50%" },
+    { image: "/moments/side-chat.webp", alt: "Two people talking at an event, palm trees behind them", caption: "The real event is the side chat", wide: true, tint: "#DDF7E5", icon: "heart", position: "60% 40%" },
   ] as { image: string | null; alt: string; caption: string; wide: boolean; tint: string; icon: IconName; position: string }[],
 
   // The NASA Hacks story on Home
