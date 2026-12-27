@@ -175,21 +175,33 @@ export const site = {
   statement:
     "I listen {headphones} first. Then I draw it, build {laptop} it, sell it, and stand at the door {door} on the day, checking that people are having a good time.",
 
-  // Photos drifting under the first screen. `image: null` shows a placeholder:
-  // put your photo in public/moments/ and write its path, e.g. "/moments/stage.webp".
+  // The photo wall drifting under the first screen. Each inner list is one column,
+  // stacked top to bottom. Photos are never cropped: `width` and `height` are the
+  // file's real size, and every column scales itself to the height of the wall.
+  // Tall photos look best alone, wide ones in twos and threes.
   // `alt` says what is in the photo, `caption` is what people read on hover.
   strip: [
-    { image: "/moments/garba.webp", alt: "A packed hall at the Garba festival, under a gold chandelier", caption: "Told you. Full room.", wide: true, tint: "#FFE9D6", icon: "mic", position: "50% 50%" },
-    { image: "/moments/nasa-mentor.webp", alt: "A NASA Hacks 2025 mentor card", caption: "Proof, in case my mom asks", wide: false, tint: "#EFEBFF", icon: "ticket", position: "55% 50%" },
-    { image: "/moments/sunhacks.webp", alt: "SUNHacks winners and organisers on stage with giant cheques", caption: "Nobody looked at the same camera", wide: true, tint: "#DDF7E5", icon: "star", position: "50% 60%" },
-    { image: "/moments/on-the-mic.webp", alt: "Seen from behind, talking into a mic, with the crowd reflected in a glass wall", caption: "Quiet guy, minute eleven", wide: false, tint: "#FFE1EC", icon: "mic", position: "0% 50%" },
-    { image: "/moments/nasa-hackathon.webp", alt: "Teams and mentors around a long table at NASA Hacks", caption: "Everyone listening. My favourite sound", wide: true, tint: "#DDEBFF", icon: "headphones", position: "25% 50%" },
-    { image: "/moments/auditorium.webp", alt: "Seen from behind, speaking to a full auditorium with red seats", caption: "It got out of hand, nicely", wide: true, tint: "#FFF1C2", icon: "smile", position: "70% 50%" },
-    { image: "/moments/backstage.webp", alt: "Smiling in a shirt, striped tie and red lanyard next to the DJ desk", caption: "Tie on. Phone at 4%", wide: false, tint: "#FFE9D6", icon: "headphones", position: "50% 60%" },
-    { image: "/moments/sih-briefing.webp", alt: "Explaining the internal Smart India Hackathon 2025 in front of a big screen", caption: "Hands do half the talking", wide: true, tint: "#DDEBFF", icon: "laptop", position: "100% 50%" },
-    { image: "/moments/listening.webp", alt: "Listening closely with folded arms while someone explains an idea", caption: "This is my listening face", wide: false, tint: "#FFE1EC", icon: "headphones", position: "62% 50%" },
-    { image: "/moments/side-chat.webp", alt: "Two people talking at an event, palm trees behind them", caption: "The real event is the side chat", wide: true, tint: "#DDF7E5", icon: "heart", position: "60% 40%" },
-  ] as { image: string | null; alt: string; caption: string; wide: boolean; tint: string; icon: IconName; position: string }[],
+    [
+      { image: "/moments/garba.webp", width: 1536, height: 1024, alt: "A packed hall at the Garba festival, under a gold chandelier", caption: "Told you. Full room.", tint: "#FFE9D6" },
+      { image: "/moments/sih-briefing.webp", width: 900, height: 600, alt: "Explaining the internal Smart India Hackathon 2025 in front of a big screen", caption: "Hands do half the talking", tint: "#DDEBFF" },
+    ],
+    [
+      { image: "/moments/backstage.webp", width: 800, height: 1000, alt: "Smiling in a shirt, striped tie and red lanyard next to the DJ desk", caption: "Tie on. Phone at 4%", tint: "#FFE9D6" },
+    ],
+    [
+      { image: "/moments/nasa-mentor.webp", width: 1280, height: 566, alt: "A NASA Hacks 2025 mentor card", caption: "Proof, in case my mom asks", tint: "#EFEBFF" },
+      { image: "/moments/sunhacks.webp", width: 800, height: 449, alt: "SUNHacks winners and organisers on stage with giant cheques", caption: "Nobody looked at the same camera", tint: "#DDF7E5" },
+      { image: "/moments/nasa-hackathon.webp", width: 1280, height: 586, alt: "Teams and mentors around a long table at NASA Hacks", caption: "Everyone listening. My favourite sound", tint: "#DDEBFF" },
+    ],
+    [
+      { image: "/moments/auditorium.webp", width: 1280, height: 767, alt: "Seen from behind, speaking to a full auditorium with red seats", caption: "It got out of hand, nicely", tint: "#FFF1C2" },
+      { image: "/moments/listening.webp", width: 1280, height: 960, alt: "Listening closely with folded arms while someone explains an idea", caption: "This is my listening face", tint: "#FFE1EC" },
+    ],
+    [
+      { image: "/moments/on-the-mic.webp", width: 1280, height: 853, alt: "Seen from behind, talking into a mic, with the crowd reflected in a glass wall", caption: "Quiet guy, minute eleven", tint: "#FFE1EC" },
+      { image: "/moments/side-chat.webp", width: 1280, height: 960, alt: "Two people talking at an event, palm trees behind them", caption: "The real event is the side chat", tint: "#DDF7E5" },
+    ],
+  ] as { image: string; width: number; height: number; alt: string; caption: string; tint: string }[][],
 
   // The NASA Hacks story on Home
   nasa: {

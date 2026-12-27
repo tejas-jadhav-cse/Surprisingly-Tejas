@@ -1,14 +1,14 @@
 import type { CSSProperties, ReactNode } from "react";
 
-type Props = { items: ReactNode[]; reverse?: boolean; secondsPerItem?: number; className?: string };
+type Props = { items: ReactNode[]; reverse?: boolean; secondsPerItem?: number; minItems?: number; className?: string };
 
 /**
  * Seamless loop: the track holds two identical halves and moves by exactly
  * -50%. Each item carries its own right margin, so the seam is invisible.
  */
-export function Marquee({ items, reverse = false, secondsPerItem = 3.5, className = "py-4" }: Props) {
+export function Marquee({ items, reverse = false, secondsPerItem = 3.5, minItems = 16, className = "py-4" }: Props) {
   // Repeat short lists so one half is always wider than the screen.
-  const repeats = Math.max(1, Math.ceil(16 / items.length));
+  const repeats = Math.max(1, Math.ceil(minItems / items.length));
   const half = Array.from({ length: repeats }, () => items).flat();
 
   return (
