@@ -175,33 +175,21 @@ export const site = {
   statement:
     "I listen {headphones} first. Then I draw it, build {laptop} it, sell it, and stand at the door {door} on the day, checking that people are having a good time.",
 
-  // The photo wall drifting under the first screen. Each inner list is one column,
-  // stacked top to bottom. Photos are never cropped: `width` and `height` are the
-  // file's real size, and every column scales itself to the height of the wall.
-  // Tall photos look best alone, wide ones in twos and threes.
+  // Photos floating past under the first screen, one after another, never cropped.
+  // `width` and `height` are the file's real size.
   // `alt` says what is in the photo, `caption` is what people read on hover.
   strip: [
-    [
-      { image: "/moments/garba.webp", width: 1536, height: 1024, alt: "A packed hall at the Garba festival, under a gold chandelier", caption: "Told you. Full room.", tint: "#FFE9D6" },
-      { image: "/moments/sih-briefing.webp", width: 900, height: 600, alt: "Explaining the internal Smart India Hackathon 2025 in front of a big screen", caption: "Hands do half the talking", tint: "#DDEBFF" },
-    ],
-    [
-      { image: "/moments/backstage.webp", width: 800, height: 1000, alt: "Smiling in a shirt, striped tie and red lanyard next to the DJ desk", caption: "Tie on. Phone at 4%", tint: "#FFE9D6" },
-    ],
-    [
-      { image: "/moments/nasa-mentor.webp", width: 1280, height: 566, alt: "A NASA Hacks 2025 mentor card", caption: "Proof, in case my mom asks", tint: "#EFEBFF" },
-      { image: "/moments/sunhacks.webp", width: 800, height: 449, alt: "SUNHacks winners and organisers on stage with giant cheques", caption: "Nobody looked at the same camera", tint: "#DDF7E5" },
-      { image: "/moments/nasa-hackathon.webp", width: 1280, height: 586, alt: "Teams and mentors around a long table at NASA Hacks", caption: "Everyone listening. My favourite sound", tint: "#DDEBFF" },
-    ],
-    [
-      { image: "/moments/auditorium.webp", width: 1280, height: 767, alt: "Seen from behind, speaking to a full auditorium with red seats", caption: "It got out of hand, nicely", tint: "#FFF1C2" },
-      { image: "/moments/listening.webp", width: 1280, height: 960, alt: "Listening closely with folded arms while someone explains an idea", caption: "This is my listening face", tint: "#FFE1EC" },
-    ],
-    [
-      { image: "/moments/on-the-mic.webp", width: 1280, height: 853, alt: "Seen from behind, talking into a mic, with the crowd reflected in a glass wall", caption: "Quiet guy, minute eleven", tint: "#FFE1EC" },
-      { image: "/moments/side-chat.webp", width: 1280, height: 960, alt: "Two people talking at an event, palm trees behind them", caption: "The real event is the side chat", tint: "#DDF7E5" },
-    ],
-  ] as { image: string; width: number; height: number; alt: string; caption: string; tint: string }[][],
+    { image: "/moments/garba.webp", width: 1536, height: 1024, alt: "A packed hall at the Garba festival, under a gold chandelier", caption: "Told you. Full room.", tint: "#FFE9D6" },
+    { image: "/moments/backstage.webp", width: 800, height: 1000, alt: "Smiling in a shirt, striped tie and red lanyard next to the DJ desk", caption: "Tie on. Phone at 4%", tint: "#FFE9D6" },
+    { image: "/moments/nasa-mentor.webp", width: 1280, height: 566, alt: "A NASA Hacks 2025 mentor card", caption: "Proof, in case my mom asks", tint: "#EFEBFF" },
+    { image: "/moments/on-the-mic.webp", width: 1280, height: 853, alt: "Seen from behind, talking into a mic, with the crowd reflected in a glass wall", caption: "Quiet guy, minute eleven", tint: "#FFE1EC" },
+    { image: "/moments/sunhacks.webp", width: 800, height: 449, alt: "SUNHacks winners and organisers on stage with giant cheques", caption: "Nobody looked at the same camera", tint: "#DDF7E5" },
+    { image: "/moments/listening.webp", width: 1280, height: 960, alt: "Listening closely with folded arms while someone explains an idea", caption: "This is my listening face", tint: "#FFE1EC" },
+    { image: "/moments/auditorium.webp", width: 1280, height: 767, alt: "Seen from behind, speaking to a full auditorium with red seats", caption: "It got out of hand, nicely", tint: "#FFF1C2" },
+    { image: "/moments/sih-briefing.webp", width: 900, height: 600, alt: "Explaining the internal Smart India Hackathon 2025 in front of a big screen", caption: "Hands do half the talking", tint: "#DDEBFF" },
+    { image: "/moments/nasa-hackathon.webp", width: 1280, height: 586, alt: "Teams and mentors around a long table at NASA Hacks", caption: "Everyone listening. My favourite sound", tint: "#DDEBFF" },
+    { image: "/moments/side-chat.webp", width: 1280, height: 960, alt: "Two people talking at an event, palm trees behind them", caption: "The real event is the side chat", tint: "#DDF7E5" },
+  ] as { image: string; width: number; height: number; alt: string; caption: string; tint: string }[],
 
   // The NASA Hacks story on Home
   nasa: {
