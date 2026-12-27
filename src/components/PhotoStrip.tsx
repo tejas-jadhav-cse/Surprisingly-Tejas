@@ -18,7 +18,7 @@ const spots = [
 ];
 
 /**
- * Small whole photos floating past, scattered high and low like prints on a wall.
+ * Whole photos floating past, scattered high and low like prints on a wall, edges just overlapping.
  * Each keeps its own shape. Widths follow the square root of that shape, so
  * tall and wide photos cover about the same area (`--print` squared).
  */
@@ -27,7 +27,7 @@ export function PhotoStrip() {
     const root = Math.sqrt(photo.width / photo.height);
     const { drop, tilt } = spots[i % spots.length];
     return (
-      <div key={photo.image} className="h-(--wall)">
+      <div key={photo.image} className="-mr-9 h-(--wall) sm:-mr-12">
         <figure
           data-cursor="Smile!"
           className="group relative rotate-(--tilt) overflow-hidden rounded-2xl transition-[rotate,scale] duration-500 ease-soft hover:z-10 hover:scale-[1.08] hover:rotate-0"
@@ -43,7 +43,7 @@ export function PhotoStrip() {
             alt={photo.alt}
             width={photo.width}
             height={photo.height}
-            sizes="(min-width: 640px) 320px, 230px"
+            sizes="(min-width: 640px) 400px, 280px"
             loading="eager"
             className="block h-auto w-full"
           />
@@ -60,7 +60,7 @@ export function PhotoStrip() {
       items={photos}
       secondsPerItem={5}
       reverse
-      className="photo-strip py-6 [--print:9rem] [--wall:16rem] sm:[--print:12.5rem] sm:[--wall:23rem]"
+      className="photo-strip py-6 [--print:11.5rem] [--wall:19rem] sm:[--print:16.5rem] sm:[--wall:28rem]"
     />
   );
 }
