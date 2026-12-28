@@ -5,7 +5,7 @@ import { siteUrl } from "@/lib/links";
 export default function sitemap(): MetadataRoute.Sitemap {
   const page = (path: string, images: string[] = []) => ({ url: `${siteUrl}${path}`, images: images.map((src) => `${siteUrl}${src}`) });
   return [
-    page("", [site.photo]),
+    page("", [site.photo, ...site.strip.map((photo) => photo.image)]),
     page("/about", [site.photo]),
     page("/works"),
     page("/contact"),

@@ -25,6 +25,7 @@ import { RisingWords } from "@/components/RisingWords";
 import { Room } from "@/components/Room";
 import { HeadlineFace, Nashik } from "@/components/Stickers";
 import { Statement } from "@/components/Statement";
+import { WhoIs } from "@/components/WhoIs";
 import { site } from "@/content";
 import { JsonLd } from "@/components/JsonLd";
 import { homeSchema } from "@/lib/schema";
@@ -204,6 +205,8 @@ export default function Home() {
         </Eyebrow>
         <Hobbies />
       </section>
+
+      <WhoIs />
 
       <Goodbye page="home" />
     </>

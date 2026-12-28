@@ -1,4 +1,6 @@
-# Portfolio
+# Tejas Jadhav, product designer and full stack developer
+
+The code behind **[tejasjadhav.design](https://tejasjadhav.design)**, my portfolio.
 
 Next.js, TypeScript, Tailwind CSS, Motion and Lenis.
 
@@ -75,6 +77,8 @@ npx vercel --prod
 
 - **Custom domain:** add it under the project's **Settings → Domains**, set `url` in
   `src/content.ts` to it, and deploy again.
+- **Search engines:** after a deploy with new words or pages, run `npm run indexnow` to tell Bing
+  and friends. For Google, use https://search.google.com/search-console.
 - **LinkedIn preview:** paste your address into https://www.linkedin.com/post-inspector/
   to check the preview card, or to refresh it after changes.
 - **On your phone:** tap Download me, Email and WhatsApp once to confirm they behave as expected.

@@ -13,7 +13,7 @@ export function Footer() {
           <li key={link.label} className="min-w-0">
             <a
               href={link.url}
-              {...(link.url === siteUrl ? {} : { target: "_blank", rel: "noopener noreferrer" })}
+              {...(link.url === siteUrl ? {} : { target: "_blank", rel: "me noopener noreferrer" })}
               className="flex min-h-14 items-center justify-center rounded-2xl bg-[#f7f7f9] px-2 transition-colors duration-300 hover:bg-ink hover:text-white"
             >
               {link.label}

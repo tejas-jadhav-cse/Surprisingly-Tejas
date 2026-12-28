@@ -45,6 +45,7 @@ export function PhotoStrip() {
             height={photo.height}
             sizes="(min-width: 640px) 400px, 280px"
             loading="eager"
+            fetchPriority="low" // ten photos must not hold up the first screen
             className="block h-auto w-full"
           />
           <figcaption className="absolute inset-x-2 bottom-2 translate-y-3 rounded-xl bg-white/92 px-2.5 py-1.5 text-center text-sm leading-tight opacity-0 transition-[opacity,translate] duration-400 ease-soft group-hover:translate-y-0 group-hover:opacity-100">

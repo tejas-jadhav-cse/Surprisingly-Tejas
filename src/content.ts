@@ -36,11 +36,11 @@ export const site = {
 
   // ---------- What Google shows (titles up to about 60 letters, descriptions up to about 155) ----------
   seo: {
-    title: "Tejas Jadhav · Full Stack Developer & Product Designer, Nashik",
+    title: "Tejas Jadhav · Product Designer & Full Stack Developer, Nashik",
     description:
-      "Portfolio of Tejas Jadhav, full stack developer and product designer in Nashik, India. Founder of SECT India, building ELRON, with five live web projects.",
+      "Portfolio of Tejas Jadhav, product designer and full stack developer in Nashik, India. Founder of SECT India, building ELRON, with five live web projects.",
     about: {
-      title: "About Tejas Jadhav · Developer, Designer, SECT India Founder",
+      title: "About Tejas Jadhav · Designer, Developer, SECT India Founder",
       description: "Tejas Jadhav studies computer science at Sandip University, Nashik. Experience, skills, a NASA Hacks Nashik win and founding SECT India (4,000+ members).",
     },
     works: {
@@ -48,7 +48,7 @@ export const site = {
       description: "Projects by Tejas Jadhav: ELRON, SECT India, Udaan Sathi, Sandip Pariksha, HealthyBites, Kalakumbh 2027 and DHRUV, with case studies and live links.",
     },
     contact: {
-      title: "Contact Tejas Jadhav · Full Stack Developer in Nashik",
+      title: "Contact Tejas Jadhav · Designer & Developer in Nashik",
       description: "Contact Tejas Jadhav by email, WhatsApp or LinkedIn, or book a call, for web development, product design, hackathons and events.",
     },
   },
@@ -180,13 +180,13 @@ export const site = {
   // `alt` says what is in the photo, `caption` is what people read on hover.
   strip: [
     { image: "/moments/garba.webp", width: 1536, height: 1024, alt: "A packed hall at the Garba festival, under a gold chandelier", caption: "Told you. Full room.", tint: "#FFE9D6" },
-    { image: "/moments/backstage.webp", width: 800, height: 1000, alt: "Smiling in a shirt, striped tie and red lanyard next to the DJ desk", caption: "Tie on. Phone at 4%", tint: "#FFE9D6" },
+    { image: "/moments/backstage.webp", width: 800, height: 1000, alt: "Tejas Jadhav smiling in a shirt, striped tie and red lanyard next to the DJ desk", caption: "Tie on. Phone at 4%", tint: "#FFE9D6" },
     { image: "/moments/nasa-mentor.webp", width: 1280, height: 566, alt: "A NASA Hacks 2025 mentor card", caption: "Proof, in case my mom asks", tint: "#EFEBFF" },
-    { image: "/moments/on-the-mic.webp", width: 1280, height: 853, alt: "Seen from behind, talking into a mic, with the crowd reflected in a glass wall", caption: "Quiet guy, minute eleven", tint: "#FFE1EC" },
+    { image: "/moments/on-the-mic.webp", width: 1280, height: 853, alt: "Tejas Jadhav from behind, talking into a mic, with the crowd reflected in a glass wall", caption: "Quiet guy, minute eleven", tint: "#FFE1EC" },
     { image: "/moments/sunhacks.webp", width: 800, height: 449, alt: "SUNHacks winners and organisers on stage with giant cheques", caption: "Nobody looked at the same camera", tint: "#DDF7E5" },
-    { image: "/moments/listening.webp", width: 1280, height: 960, alt: "Listening closely with folded arms while someone explains an idea", caption: "This is my listening face", tint: "#FFE1EC" },
-    { image: "/moments/auditorium.webp", width: 1280, height: 767, alt: "Seen from behind, speaking to a full auditorium with red seats", caption: "It got out of hand, nicely", tint: "#FFF1C2" },
-    { image: "/moments/sih-briefing.webp", width: 900, height: 600, alt: "Explaining the internal Smart India Hackathon 2025 in front of a big screen", caption: "Hands do half the talking", tint: "#DDEBFF" },
+    { image: "/moments/listening.webp", width: 1280, height: 960, alt: "Tejas Jadhav listening closely with folded arms while someone explains an idea", caption: "This is my listening face", tint: "#FFE1EC" },
+    { image: "/moments/auditorium.webp", width: 1280, height: 767, alt: "Tejas Jadhav from behind, speaking to a full auditorium with red seats", caption: "It got out of hand, nicely", tint: "#FFF1C2" },
+    { image: "/moments/sih-briefing.webp", width: 900, height: 600, alt: "Tejas Jadhav explaining the internal Smart India Hackathon 2025 in front of a big screen", caption: "Hands do half the talking", tint: "#DDEBFF" },
     { image: "/moments/nasa-hackathon.webp", width: 1280, height: 586, alt: "Teams and mentors around a long table at NASA Hacks", caption: "Everyone listening. My favourite sound", tint: "#DDEBFF" },
     { image: "/moments/side-chat.webp", width: 1280, height: 960, alt: "Two people talking at an event, palm trees behind them", caption: "The real event is the side chat", tint: "#DDF7E5" },
   ] as { image: string; width: number; height: number; alt: string; caption: string; tint: string }[],
@@ -363,6 +363,34 @@ export const site = {
     ],
     last: "That one is mine. I love you, but no.",
     more: "Fine, open another bar",
+  },
+
+  // The plain facts, for people (and search engines) who came looking for my name
+  who: {
+    title: "Who is Tejas Jadhav?",
+    text: "A product designer and full stack developer in Nashik, India. Also a computer science student at Sandip University. Also hungry.",
+    facts: [
+      {
+        title: "The designer",
+        text: "Product design at Udaan Sathi, UI/UX at Swifty9 and visual design at Grothify. Interviews first, Figma second.",
+        link: { label: "See my work", href: "/works" },
+      },
+      {
+        title: "The developer",
+        text: "Web apps in TypeScript, React, Next.js and Node.js. Sandip Pariksha, DHRUV and HealthyBites are all live.",
+        link: { label: "Read a case study", href: "/works/sandip-pariksha" },
+      },
+      {
+        title: "The founder",
+        text: "I started SECT India, a community of 4,000+ people in tech and business. Now I’m building ELRON, a free event platform.",
+        link: { label: "More about me", href: "/about" },
+      },
+      {
+        title: "Wrong Tejas Jadhav?",
+        text: "It’s a popular name. I’m the one from Nashik, with the headphones. If you wanted another one, stay for chai anyway.",
+        link: { label: "Say hi", href: "/contact" },
+      },
+    ],
   },
 
   // When the kitchen opens, in 24-hour Nashik time. {time} counts down live.

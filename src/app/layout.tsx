@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
   authors: [{ name: site.name }],
   openGraph: { type: "website", siteName: site.name, locale: "en_IN" },
-  twitter: { card: "summary_large_image" },
+  twitter: { card: "summary_large_image", creator: "@TejasCse" },
 };
 
 export const viewport: Viewport = { themeColor: "#ffffff" };

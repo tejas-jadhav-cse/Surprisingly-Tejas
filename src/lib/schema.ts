@@ -1,5 +1,5 @@
 import { site, type Project } from "@/content";
-import { siteUrl, socials } from "./links";
+import { siteHost, siteUrl, socials } from "./links";
 
 /*
  * Facts for search engines (schema.org). Many people share my name, so this says which one I am.
@@ -7,6 +7,7 @@ import { siteUrl, socials } from "./links";
  */
 const me = { "@id": `${siteUrl}/#me` };
 const website = { "@id": `${siteUrl}/#website` };
+const sect = { "@type": "Organization", "@id": `${siteUrl}/#sect-india`, name: "SECT India", foundingDate: "2024-08", founder: me };
 const sandip = { "@type": "CollegeOrUniversity", name: "Sandip University", url: "https://www.sandipuniversity.edu.in" };
 
 const person = {
@@ -18,12 +19,13 @@ const person = {
   url: siteUrl,
   image: `${siteUrl}${site.photo}`,
   description: site.seo.description,
-  jobTitle: ["Full Stack Developer", "Product Designer"],
+  disambiguatingDescription: "Product designer and full stack developer in Nashik, India. Founder of SECT India and student at Sandip University.",
+  jobTitle: ["Product Designer", "Full Stack Developer"],
   worksFor: sandip,
-  affiliation: [sandip, { "@type": "Organization", name: "SECT India" }],
+  affiliation: [sandip, sect],
   alumniOf: { "@type": "HighSchool", name: site.school.full },
   address: { "@type": "PostalAddress", addressLocality: site.city, addressRegion: "Maharashtra", addressCountry: "IN" },
-  knowsAbout: ["Full stack development", "Product design", "UI/UX design", "React", "Next.js", "TypeScript", "Node.js", "Figma", "Event management"],
+  knowsAbout: ["Product design", "UI/UX design", "Design systems", "Full stack development", "React", "Next.js", "TypeScript", "Node.js", "Figma", "Event management"],
   identifier: { "@type": "PropertyValue", propertyID: "ORCID", value: site.orcid },
   sameAs: socials.map((link) => link.url),
 };
@@ -47,7 +49,8 @@ const project = (p: Project) => ({
 });
 
 export const homeSchema = [
-  { "@type": "WebSite", ...website, url: siteUrl, name: site.name, alternateName: "Tejas Jadhav Portfolio", inLanguage: "en-IN", publisher: me },
+  { "@type": "WebSite", ...website, url: siteUrl, name: site.name, alternateName: ["Tejas Jadhav Portfolio", siteHost], inLanguage: "en-IN", publisher: me },
+  { "@type": "ProfilePage", url: siteUrl, name: site.seo.title, isPartOf: website, mainEntity: me },
   person,
 ];
 

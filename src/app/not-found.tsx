@@ -1,6 +1,6 @@
 import { PillButton } from "@/components/PillButton";
 
-export const metadata = { title: "Page not found" };
+export const metadata = { title: "Page not found", robots: { index: false } };
 
 export default function NotFound() {
   return (
